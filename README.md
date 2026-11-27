@@ -4,13 +4,22 @@ Um jogo idle aconchegante em pixel art: faça carinho no gato, junte Bolinhas de
 
 > **Versão de teste.** O jogo ainda está em desenvolvimento e o progresso pode ser apagado em versões futuras.
 
-## Como jogar (Windows)
+## Como jogar
 
-1. Abra a aba **[Releases](../../releases)** e baixe o arquivo `AbrigoDeGatos-…-windows.zip` da versão mais recente.
-2. Extraia o zip numa pasta.
-3. Abra `AbrigoDeGatos.exe`.
+Abra a aba **[Releases](../../releases)** e baixe o arquivo da versão mais recente para o seu sistema.
+
+### Windows
+
+1. Baixe  e extraia numa pasta.
+2. Abra .
 
 O Windows pode mostrar o aviso "O Windows protegeu o computador", porque o executável ainda não é assinado. Clique em **Mais informações → Executar assim mesmo**.
+
+### Linux (x86_64)
+
+1. Baixe .
+2. Extraia e rode:
+   \   Requer OpenGL 3.3 (drivers de vídeo comuns, inclusive Mesa).
 
 **Controles:** clique no gato (ou Espaço) para fazer carinho · **O** abre as Opções · **Esc** fecha janelas.
 
