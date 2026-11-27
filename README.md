@@ -18,6 +18,10 @@ O Windows pode mostrar o aviso "O Windows protegeu o computador", porque o execu
 
 Achou um bug ou tem uma sugestão? Abra uma **[Issue](../../issues)** contando o que aconteceu e, se puder, mande um print.
 
+## Termos de uso
+
+Ao baixar ou jogar, você concorda com os **[Termos de Uso](TERMOS_DE_USO.md)**. Em resumo: o jogo é só para você jogar e testar. Não é permitido extrair, copiar, descompilar, modificar ou redistribuir o jogo ou o conteúdo dele. Para indicar o jogo a alguém, compartilhe o link desta página.
+
 ## Créditos
 
 Os créditos completos e as licenças das fontes vêm dentro do zip (`CREDITOS.txt`).
