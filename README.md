@@ -10,16 +10,23 @@ Abra a aba **[Releases](../../releases)** e baixe o arquivo da versão mais rece
 
 ### Windows
 
-1. Baixe  e extraia numa pasta.
-2. Abra .
+1. Baixe `AbrigoDeGatos-…-windows.zip` e extraia numa pasta.
+2. Abra `AbrigoDeGatos.exe`.
 
 O Windows pode mostrar o aviso "O Windows protegeu o computador", porque o executável ainda não é assinado. Clique em **Mais informações → Executar assim mesmo**.
 
 ### Linux (x86_64)
 
-1. Baixe .
+1. Baixe `AbrigoDeGatos-…-linux-x86_64.tar.gz`.
 2. Extraia e rode:
-   \   Requer OpenGL 3.3 (drivers de vídeo comuns, inclusive Mesa).
+
+   ```sh
+   tar -xzf AbrigoDeGatos-*-linux-x86_64.tar.gz
+   cd AbrigoDeGatos
+   ./AbrigoDeGatos.x86_64
+   ```
+
+Requer OpenGL 3.3 (drivers de vídeo comuns, inclusive Mesa).
 
 **Controles:** clique no gato (ou Espaço) para fazer carinho · **O** abre as Opções · **Esc** fecha janelas.
 
@@ -33,6 +40,6 @@ Ao baixar ou jogar, você concorda com os **[Termos de Uso](TERMOS_DE_USO.md)**.
 
 ## Créditos
 
-Os créditos completos e as licenças das fontes vêm dentro do zip (`CREDITOS.txt`).
+Os créditos completos e as licenças das fontes vêm dentro do pacote baixado (`CREDITOS.txt`).
 
 © Cozynhando Studio. Todos os direitos reservados. Este repositório distribui apenas o jogo compilado para teste.
